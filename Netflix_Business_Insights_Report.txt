@@ -1,0 +1,56 @@
+
+NETFLIX DATA ANALYSIS
+BUSINESS INSIGHTS REPORT
+
+1. DATASET OVERVIEW
+Total Titles: 8790
+Movies: 6126
+TV Shows: 2664
+
+2. TOP 5 COUNTRIES
+country
+United States     3240
+India             1057
+United Kingdom     638
+Pakistan           421
+Not Given          287
+
+3. TOP 5 GENRES
+listed_in
+International Movies      2752
+Dramas                    2426
+Comedies                  1674
+International TV Shows    1349
+Documentaries              869
+
+4. TOP 5 CONTENT RATINGS
+rating
+TV-MA    3205
+TV-14    2157
+TV-PG     861
+R         799
+PG-13     490
+
+5. RELEASE YEAR ANALYSIS
+release_year
+2021     592
+2020     953
+2019    1030
+2018    1146
+2017    1030
+2016     901
+2015     555
+2014     352
+2013     286
+2012     236
+
+6. BUSINESS INSIGHTS
+- The dataset contains both Movies and TV Shows.
+- The top countries show where Netflix content is concentrated.
+- The top genres indicate popular content categories.
+- Content ratings help identify audience age categories.
+- Release year trends help understand the distribution of content over time.
+
+CONCLUSION
+This analysis provides an overview of Netflix's content
+distribution, genres, countries, ratings and release years.
